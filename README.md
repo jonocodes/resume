@@ -50,5 +50,6 @@ field is empty.
 The repo is private; only the public render is published. On every push to `main`,
 `.github/workflows/pages.yml` runs `build_site.sh`, which writes `render.py --public` to
 `_site/index.html`, copies in the committed public PDF/ODT, and fails if any private field
-survived. That folder is deployed to Pages at https://jonocodes.github.io/resume/.
+survived. On screens under 700px wide, `index.html` switches to one column (Experience
+first, sidebar sections after) with larger text; print and PDF are unaffected. That folder is deployed to Pages at https://jonocodes.github.io/resume/.
 The workflow does not rebuild the PDF, so run `just build` and commit before pushing.

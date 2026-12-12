@@ -65,6 +65,28 @@
   .stats { margin: 0 0 5pt; }
   /* private fields are filled from env vars by render.py; unfilled ones stay hidden */
   .private:has([data-env]:empty) { display: none; }
+
+  /* phones: one column, main content first, larger type. Screen-only, so print/PDF are unchanged */
+  @media screen and (max-width: 700px) {
+    body { font-size: 15px; line-height: 1.45; }
+    .page { padding: 20px 16px 32px; }
+    header { display: block; }
+    h1 { font-size: 30px; }
+    .tagline { font-size: 16px; }
+    .contact { text-align: left; font-size: 14px; margin-top: 8px; }
+    .cols { display: flex; flex-direction: column; }
+    main { order: 1; }
+    aside { order: 2; border-right: 0; padding-right: 0; }
+    aside p, aside li, .dates, .url { font-size: 14px; }
+    h2 { font-size: 13px; margin-top: 22px; }
+    aside section:first-child > h2 { margin-top: 22px; }
+    .org { font-size: 16px; }
+    .job { margin-bottom: 14px; }
+    .job-head { flex-wrap: wrap; gap: 0 8pt; }
+    ul.bul { padding-left: 18px; }
+    ul.bul li, .item { margin-bottom: 6px; }
+    a { overflow-wrap: anywhere; }
+  }
 </style>
 </head>
 <body>
@@ -87,7 +109,7 @@
 
   <section>
     <h2>Recommendations</h2>
-    <p style="margin:0">Reviews from previous managers: <a class="url" href="https://www.linkedin.com/in/jfinger/details/recommendations/">see them on LinkedIn</a></p>
+    <p style="margin:0">Reviews from 10+ previous managers: <a class="url" href="https://www.linkedin.com/in/jfinger/details/recommendations/">see them on LinkedIn</a></p>
   </section>
 
   <section>
@@ -105,12 +127,23 @@
   <section>
     <h2>Talks</h2>
     <ul>
-      <li><span class="label">Do You Even Need a Backend? Persistent Storage for Offline-First Web Apps</span><span class="sub">SCaLE 24x · 2027</span></li>
-      <li><span class="label">Penetration Testing the OWASP Top 10</span><span class="sub">Hands-on Juice Shop workshop · 2023–24; talk at SCaLE · 2026</span></li>
+      <li><span class="label">Do You Even Need a Backend? Persistent Storage for Offline-First Web Apps</span><span class="sub">SoCal Linux Expo 2027</span></li>
+      <li><span class="label">Penetration Testing the OWASP Top 10</span><span class="sub">SoCal Linux Expo 2026</span></li>
       <li><span class="label">Computer Keyboards</span><span class="sub">Recurring talk, given many times over the years</span></li>
       <li><span class="label">Designing APIs to Address the GraphQL n+1 Problem</span><span class="sub">Udemy tech talk · 2021</span></li>
       <li><span class="label">The Secret Language of Juggling</span><span class="sub">Recurring talk, given many times over the years</span></li>
       <li><a class="url" href="https://www.dgt.is">More at dgt.is</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Writing</h2>
+    <p style="margin:0 0 3pt">Front page of Hacker News:</p>
+    <ul>
+      <li><a class="label" href="https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/">Confessions of a Good Samaritan Coder</a><span class="sub">2026</span></li>
+      <li><a class="label" href="https://www.dgt.is/blog/2026-10-07-deepseek-freek-out/">Why Isn't the Industry Freaking Out About DeepSeek 4.1 Flash?</a><span class="sub">2026</span></li>
+      <li><a class="label" href="https://www.dgt.is/blog/2025-01-10-nix-death-by-a-thousand-cuts/">Nix: Death by a Thousand Cuts</a><span class="sub">2025</span></li>
+      <li><a class="url" href="https://www.dgt.is/blog/">More at dgt.is/blog</a></li>
     </ul>
   </section>
 
@@ -201,7 +234,7 @@
     <h2>Open Source</h2>
     <p class="stats">2,400+ commits and 540+ pull requests across 137 repositories over 17 years. Full activity: <a class="url" href="https://jonocodes.github.io/activity/">jonocodes.github.io/activity</a></p>
     <div class="item"><b>remoteStorage ecosystem</b> — Concurrency and disconnect fixes in the armadietto server, token refresh in remotestorage.js, spec contributions</div>
-    <div class="item"><b>NixOS / nixpkgs</b> — Package maintainer</div>
+    <div class="item"><b>NixOS / nixpkgs</b> — Linux package maintainer</div>
     <div class="item"><b>SQLAdmin</b> — Feature development, bug fixing and styling for the SQLAlchemy/FastAPI admin panel <span class="tech">(Python)</span></div>
     <div class="item"><b>Cypht</b> — Packaging, configuration, testing and project management for the web email client <span class="tech">(Docker, PHP)</span></div>
     <div class="item sub">Also: Gedit plugins, OpenFaaS</div>
