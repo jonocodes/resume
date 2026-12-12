@@ -87,6 +87,31 @@
     ul.bul li, .item { margin-bottom: 6px; }
     a { overflow-wrap: anywhere; }
   }
+
+  /* phones with JS: the two columns side by side, swiped between (html.swipe is set by the script
+     at the end of the page). Without JS the single-column layout above is the fallback. */
+  .switch { display: none; }
+  @media screen and (max-width: 700px) {
+    html.swipe .cols { flex-direction: row; align-items: flex-start; gap: 14px;
+      overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none;
+      margin: 0 -16px; padding: 0 16px; scroll-padding: 0 16px; }
+    html.swipe .cols::-webkit-scrollbar { display: none; }
+    html.swipe .cols > main, html.swipe .cols > aside {
+      flex: 0 0 calc(100% - 30px); scroll-snap-align: start; transition: opacity .2s; }
+    html.swipe .cols > .dim { opacity: .35; }
+    html.swipe main section:first-child > h2, html.swipe aside section:first-child > h2 { margin-top: 4px; }
+    html.swipe .switch { display: flex; position: sticky; top: 0; z-index: 5; background: #fff; gap: 6px;
+      padding: 10px 0; margin-bottom: 6px; border-bottom: 1px solid var(--rule); }
+    .switch button { flex: 1; font: inherit; font-size: 14px; font-weight: 600; padding: 7px 0; cursor: pointer;
+      border-radius: 999px; border: 1px solid var(--rule); background: #fff; color: var(--muted); }
+    .switch button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+    html.swipe .skills li { margin-bottom: 8px; }
+    html.swipe .skills .label { font-size: 12px; color: var(--muted); margin-bottom: 3px; }
+    html.swipe .chip { display: inline-block; font-size: 13px; line-height: 1.2; padding: 3px 8px;
+      margin: 0 4px 4px 0; border-radius: 999px; background: var(--side-bg); border: 1px solid var(--rule); }
+  }
+  /* skill chips read as the original comma list anywhere the swipe layout is off */
+  html:not(.swipe) .chip:not(:last-child)::after { content: ", "; }
 </style>
 </head>
 <body>
@@ -253,5 +278,61 @@
 </main>
 </div>
 </div>
+<script>
+// Phones: show Experience and the sidebar as two side-by-side columns you swipe between,
+// with a sticky switch. The page height follows the column being shown.
+(() => {
+  const mq = matchMedia('screen and (max-width: 700px)');
+  const cols = document.querySelector('.cols');
+  const panes = [cols.querySelector('main'), cols.querySelector('aside')];
+  let sw, btns, active = -1;
+  const left = i => panes[i].offsetLeft - panes[0].offsetLeft;
+  const fit = () => { if (active >= 0) cols.style.height = panes[active].offsetHeight + 'px'; };
+  const setActive = i => {
+    if (i === active) return;
+    const first = active === -1; active = i;
+    btns.forEach((b, j) => b.classList.toggle('on', j === i));
+    panes.forEach((p, j) => p.classList.toggle('dim', j !== i));
+    // scrolled down into the other column? jump back to the top of this one
+    const top = cols.getBoundingClientRect().top + scrollY - sw.offsetHeight - 6;
+    if (!first && scrollY > top) scrollTo({ top, behavior: 'instant' });
+    fit();
+  };
+  const setup = () => {
+    // skills as chips
+    const skills = [...panes[1].querySelectorAll(':scope > section')]
+      .find(s => s.querySelector('h2').textContent.trim() === 'Skills');
+    skills.classList.add('skills');
+    skills.querySelectorAll('li').forEach(li => {
+      const label = li.querySelector('.label');
+      const text = li.textContent.slice(label.textContent.length);
+      li.replaceChildren(label, ...text.split(/,\s*(?![^()]*\))/).map(t => {
+        const c = document.createElement('span'); c.className = 'chip'; c.textContent = t.trim(); return c;
+      }));
+    });
+    sw = document.createElement('div'); sw.className = 'switch';
+    btns = ['Experience', 'Skills & more'].map((t, i) => {
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = t;
+      b.onclick = () => cols.scrollTo({ left: left(i), behavior: 'smooth' });
+      sw.append(b); return b;
+    });
+    cols.before(sw);
+    cols.addEventListener('scroll', () => setActive(cols.scrollLeft > left(1) / 2 ? 1 : 0), { passive: true });
+    panes.forEach(p => new ResizeObserver(fit).observe(p));
+  };
+  const apply = () => {
+    if (mq.matches) {
+      if (!sw) setup();
+      document.documentElement.classList.add('swipe');
+      active = -1; cols.scrollLeft = 0; setActive(0);
+    } else {
+      document.documentElement.classList.remove('swipe');
+      cols.style.height = ''; panes.forEach(p => p.classList.remove('dim')); active = -1;
+    }
+  };
+  mq.addEventListener('change', apply);
+  apply();
+})();
+</script>
 </body>
 </html>
