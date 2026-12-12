@@ -18,6 +18,7 @@ just build   # PDFs (via headless chromium) + editable ODTs
 just check   # private values are absent from the repo and public builds, present in private ones
 just all     # clean + build + check
 just clean   # remove generated files
+just site    # public web version into _site/ (what Pages serves)
 ```
 
 Outputs, in the project root:
@@ -43,3 +44,11 @@ fills them from the env (an `<a>` also gets `href` = `data-href-prefix` + value)
 every `.private` wrapper for the public build. Both `build.sh` and `build_odt.py` go through
 it. Opening `index.html` directly shows the public version: CSS hides any wrapper whose
 field is empty.
+
+## Web version (GitHub Pages)
+
+The repo is private; only the public render is published. On every push to `main`,
+`.github/workflows/pages.yml` runs `build_site.sh`, which writes `render.py --public` to
+`_site/index.html`, copies in the committed public PDF/ODT, and fails if any private field
+survived. That folder is deployed to Pages at https://jonocodes.github.io/resume/.
+The workflow does not rebuild the PDF, so run `just build` and commit before pushing.

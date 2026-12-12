@@ -4,3 +4,4 @@
 .direnv/
 __pycache__/
 .claude/settings.local.json
+_site/

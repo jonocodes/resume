@@ -32,5 +32,9 @@ check:
     [ $fail = 0 ] && echo "OK"
     exit $fail
 
+# Build the public web version into _site/ (what CI deploys to Pages)
+site:
+    ./build_site.sh
+
 # Build, then check
 all: clean build check
