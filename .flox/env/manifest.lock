@@ -1,0 +1,660 @@
+{
+  "lockfile-version": 1,
+  "manifest": {
+    "schema-version": "1.19.0",
+    "install": {
+      "beautifulsoup4": {
+        "pkg-path": "python313Packages.beautifulsoup4"
+      },
+      "chromium": {
+        "pkg-path": "chromium",
+        "systems": [
+          "aarch64-linux",
+          "x86_64-linux"
+        ]
+      },
+      "just": {
+        "pkg-path": "just"
+      },
+      "odfpy": {
+        "pkg-path": "python313Packages.odfpy"
+      },
+      "poppler-utils": {
+        "pkg-path": "poppler-utils"
+      },
+      "python313": {
+        "pkg-path": "python313"
+      },
+      "unzip": {
+        "pkg-path": "unzip"
+      }
+    },
+    "vars": {
+      "CHROME": "chromium"
+    },
+    "hook": {},
+    "profile": {},
+    "options": {}
+  },
+  "packages": [
+    {
+      "attr_path": "python313Packages.beautifulsoup4",
+      "broken": false,
+      "derivation": "/nix/store/rkfzch6iyww83iz9nrqn4kgq3pfki6dg-python3.13-beautifulsoup4-4.15.0.drv",
+      "description": "HTML and XML parser",
+      "install_id": "beautifulsoup4",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "python3.13-beautifulsoup4-4.15.0",
+      "pname": "beautifulsoup4",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T05:48:23.852450Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "python3.13-beautifulsoup4-4.15.0",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "dist": "/nix/store/kxmpg24mj29kax48la9qdmsrh4p70vcz-python3.13-beautifulsoup4-4.15.0-dist",
+        "doc": "/nix/store/vd8jzl0bcblqak2b1d0mmcl8mgpqs6jd-python3.13-beautifulsoup4-4.15.0-doc",
+        "out": "/nix/store/2l47lcrxw9icdgh8kcj52s2v97idmggz-python3.13-beautifulsoup4-4.15.0"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "python313Packages.beautifulsoup4",
+      "broken": false,
+      "derivation": "/nix/store/whfp6h1ma6ycs8ld25nvy83p70g0gm4g-python3.13-beautifulsoup4-4.15.0.drv",
+      "description": "HTML and XML parser",
+      "install_id": "beautifulsoup4",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "python3.13-beautifulsoup4-4.15.0",
+      "pname": "beautifulsoup4",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:55.175360Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "python3.13-beautifulsoup4-4.15.0",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "dist": "/nix/store/8cz2pf44lfdg8k3zpdq1dbvciq5vbck8-python3.13-beautifulsoup4-4.15.0-dist",
+        "doc": "/nix/store/vmvhh6y3ma1fyz1w5z0xli538xbvmkqm-python3.13-beautifulsoup4-4.15.0-doc",
+        "out": "/nix/store/44frdn46kpn4r48y6h7dl2mv91q1gcss-python3.13-beautifulsoup4-4.15.0"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "python313Packages.beautifulsoup4",
+      "broken": false,
+      "derivation": "/nix/store/x422dzggcc6y00a8ikj6ymh1rhppkr08-python3.13-beautifulsoup4-4.15.0.drv",
+      "description": "HTML and XML parser",
+      "install_id": "beautifulsoup4",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "python3.13-beautifulsoup4-4.15.0",
+      "pname": "beautifulsoup4",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:10.846104Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "python3.13-beautifulsoup4-4.15.0",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "dist": "/nix/store/6wb952nkg88vnr2g522lfg8nvdgcrria-python3.13-beautifulsoup4-4.15.0-dist",
+        "doc": "/nix/store/62qgfva01fyy2z8z7wd50m7n8ifkj2zm-python3.13-beautifulsoup4-4.15.0-doc",
+        "out": "/nix/store/c2v8l4n0f2a2rgyiwc7bag9f3hxkvyn5-python3.13-beautifulsoup4-4.15.0"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "chromium",
+      "broken": false,
+      "derivation": "/nix/store/xirncrq8qllav2ac3kw011ykx4krkniv-chromium-158.0.8127.107.drv",
+      "description": "Open source web browser from Google",
+      "install_id": "chromium",
+      "license": "BSD-3-Clause",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "chromium-158.0.8127.107",
+      "pname": "chromium",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:54.942200Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "158.0.8127.107",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/6hs7jkl7iid2w5xr8fdpgf8rismb8f1r-chromium-158.0.8127.107",
+        "sandbox": "/nix/store/zxjf5h42hw2xq7dcjsicxsd9pg0b2j1q-chromium-158.0.8127.107-sandbox"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "chromium",
+      "broken": false,
+      "derivation": "/nix/store/jvprbkhxz8h30s92xv9k5dmba2jjay4i-chromium-158.0.8127.107.drv",
+      "description": "Open source web browser from Google",
+      "install_id": "chromium",
+      "license": "BSD-3-Clause",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "chromium-158.0.8127.107",
+      "pname": "chromium",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:10.476575Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "158.0.8127.107",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/z1vn0iz2j8m70psjnr1g1ha570n9dh8y-chromium-158.0.8127.107",
+        "sandbox": "/nix/store/27w8xhia2gbvzbj5y6ck1rxykl3chkh8-chromium-158.0.8127.107-sandbox"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "just",
+      "broken": false,
+      "derivation": "/nix/store/xmvp2cr1hry7l7xkfc00516g0mkkg9sv-just-1.59.0.drv",
+      "description": "Handy way to save and run project-specific commands",
+      "install_id": "just",
+      "license": "CC0-1.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "just-1.59.0",
+      "pname": "just",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T05:48:23.667900Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "1.59.0",
+      "outputs_to_install": [
+        "man",
+        "man",
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "doc": "/nix/store/lhg7jks95y2kzlh4ch2yccxmbiyl2q6q-just-1.59.0-doc",
+        "man": "/nix/store/mb4wgxr2dikwpc33np63nvd1g5jbfcax-just-1.59.0-man",
+        "out": "/nix/store/h83ri73zzsigajr9m2mcxa7mnhhzcjq9-just-1.59.0"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "just",
+      "broken": false,
+      "derivation": "/nix/store/hx3i7sk9ajzj19h0ifwkrnk1rq02jyah-just-1.59.0.drv",
+      "description": "Handy way to save and run project-specific commands",
+      "install_id": "just",
+      "license": "CC0-1.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "just-1.59.0",
+      "pname": "just",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:55.078250Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "1.59.0",
+      "outputs_to_install": [
+        "man",
+        "man",
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "doc": "/nix/store/v83kyigrga81nyvmwzjg69z7j3mlk6w7-just-1.59.0-doc",
+        "man": "/nix/store/walbbhh7gg2snxj19lmjin8q3dvjqyb4-just-1.59.0-man",
+        "out": "/nix/store/vvmyaqnryf0zpnwn3npg5cyzxashks2n-just-1.59.0"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "just",
+      "broken": false,
+      "derivation": "/nix/store/425ls0fm2qf4lz8698mxagw9bvycpq4l-just-1.59.0.drv",
+      "description": "Handy way to save and run project-specific commands",
+      "install_id": "just",
+      "license": "CC0-1.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "just-1.59.0",
+      "pname": "just",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:10.756867Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "1.59.0",
+      "outputs_to_install": [
+        "man",
+        "man",
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "doc": "/nix/store/v5vhrhh9z9zwmsj9kswq5xfs317n5p7p-just-1.59.0-doc",
+        "man": "/nix/store/iap6bks4q65fnq68gvdh7ikpl3mw48nx-just-1.59.0-man",
+        "out": "/nix/store/x9glizbz3pbhr88xf3wlxq2k73g33j5g-just-1.59.0"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "python313Packages.odfpy",
+      "broken": false,
+      "derivation": "/nix/store/x9gimr10ra60i77fqnxccxs59n3vnd2l-python3.13-odfpy-1.4.1.drv",
+      "description": "Python API and tools to manipulate OpenDocument files",
+      "install_id": "odfpy",
+      "license": "Apache-2.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "python3.13-odfpy-1.4.1",
+      "pname": "odfpy",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T05:48:23.911095Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "1.4.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "dist": "/nix/store/bb2kssfv179bihaw03y683q18vs35l7c-python3.13-odfpy-1.4.1-dist",
+        "out": "/nix/store/ffckjvf0r0lgf9ir0swh0x8dpqy0dnyl-python3.13-odfpy-1.4.1"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "python313Packages.odfpy",
+      "broken": false,
+      "derivation": "/nix/store/5wd1979hkjjqpjk2xgfbibinnx7fhp72-python3.13-odfpy-1.4.1.drv",
+      "description": "Python API and tools to manipulate OpenDocument files",
+      "install_id": "odfpy",
+      "license": "Apache-2.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "python3.13-odfpy-1.4.1",
+      "pname": "odfpy",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:55.194153Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "1.4.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "dist": "/nix/store/fna9c8nvn2yf4hpjpdqnqmnhr18mgr77-python3.13-odfpy-1.4.1-dist",
+        "out": "/nix/store/ynyh2yivjzg3dlkqhliyl4v1rzvczvgx-python3.13-odfpy-1.4.1"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "python313Packages.odfpy",
+      "broken": false,
+      "derivation": "/nix/store/vjbnjkp7i58iqjcfycmgi9wy10x0lz64-python3.13-odfpy-1.4.1.drv",
+      "description": "Python API and tools to manipulate OpenDocument files",
+      "install_id": "odfpy",
+      "license": "Apache-2.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "python3.13-odfpy-1.4.1",
+      "pname": "odfpy",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:10.865456Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "1.4.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "dist": "/nix/store/w6ffmx71g63r451dzzkcgph6zmz7hfwk-python3.13-odfpy-1.4.1-dist",
+        "out": "/nix/store/kx394vkcjy9qihs470842fr90l88p4lg-python3.13-odfpy-1.4.1"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "poppler-utils",
+      "broken": false,
+      "derivation": "/nix/store/w8zpayr24sf37z8b82c0738bbswwg38s-poppler-utils-26.11.0.drv",
+      "description": "PDF rendering library",
+      "install_id": "poppler-utils",
+      "license": "GPL-2.0-or-later",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "poppler-utils-26.11.0",
+      "pname": "poppler-utils",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T05:48:23.807714Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "26.11.0",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "dev": "/nix/store/br0v184qz495nw3hrac979a709sw859w-poppler-utils-26.11.0-dev",
+        "out": "/nix/store/1hkyi946j0aqa46sn9x0wbsv29i9y4nq-poppler-utils-26.11.0"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "poppler-utils",
+      "broken": false,
+      "derivation": "/nix/store/dcirz35893942mlng4lxslbaryff69sl-poppler-utils-26.11.0.drv",
+      "description": "PDF rendering library",
+      "install_id": "poppler-utils",
+      "license": "GPL-2.0-or-later",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "poppler-utils-26.11.0",
+      "pname": "poppler-utils",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:55.166948Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "26.11.0",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "dev": "/nix/store/660s7cwnfxmgszrbr7j90ma28406qdw3-poppler-utils-26.11.0-dev",
+        "out": "/nix/store/n5x2xad2g36axibxprc34kpb2qsw7rs1-poppler-utils-26.11.0"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "poppler-utils",
+      "broken": false,
+      "derivation": "/nix/store/alvfan1f0d1yxl78vcm4jcfkdcb43prc-poppler-utils-26.11.0.drv",
+      "description": "PDF rendering library",
+      "install_id": "poppler-utils",
+      "license": "GPL-2.0-or-later",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "poppler-utils-26.11.0",
+      "pname": "poppler-utils",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:10.837430Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "26.11.0",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "dev": "/nix/store/p1ivqcd1i4nvnw1l5nzh7k4gm62013j7-poppler-utils-26.11.0-dev",
+        "out": "/nix/store/014w41in0vvp4ndd693729lh2bz5lk1b-poppler-utils-26.11.0"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "python313",
+      "broken": false,
+      "derivation": "/nix/store/i5q2fgjijcp2hm7dibwlqq16cddm6ii7-python3-3.13.18.drv",
+      "description": "High-level dynamically-typed programming language",
+      "install_id": "python313",
+      "license": "Python-2.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "python3-3.13.18",
+      "pname": "python313",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T05:48:23.848038Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "python3-3.13.18",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/x99c954xqhv71l56f8rj3ygqwsxnsyl0-python3-3.13.18"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "python313",
+      "broken": false,
+      "derivation": "/nix/store/ydygl9x2v0rjyhanv94r1178pjvcgxjs-python3-3.13.18.drv",
+      "description": "High-level dynamically-typed programming language",
+      "install_id": "python313",
+      "license": "Python-2.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "python3-3.13.18",
+      "pname": "python313",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:55.171074Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "python3-3.13.18",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "debug": "/nix/store/blwp3h60ydhp9gwpvs3h6fbwp0jf8r49-python3-3.13.18-debug",
+        "out": "/nix/store/hwg52pb07n64a6ha07y7k1nq3xfgsl00-python3-3.13.18"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "python313",
+      "broken": false,
+      "derivation": "/nix/store/36q857dniq3kpgisa1m9hxws3jmxgbvw-python3-3.13.18.drv",
+      "description": "High-level dynamically-typed programming language",
+      "install_id": "python313",
+      "license": "Python-2.0",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "python3-3.13.18",
+      "pname": "python313",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:10.841722Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "python3-3.13.18",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "debug": "/nix/store/g0zs2bv6hbz25q7kzgjkp6amxszscw7s-python3-3.13.18-debug",
+        "out": "/nix/store/mfgf8il6inzz4fk90aq1zjha52mn0mjl-python3-3.13.18"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "unzip",
+      "broken": false,
+      "derivation": "/nix/store/0s08anay1zqf1jq94iy78vxz8h2s47b7-unzip-6.0.drv",
+      "description": "Extraction utility for archives compressed in .zip format",
+      "install_id": "unzip",
+      "license": "Info-ZIP",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "unzip-6.0",
+      "pname": "unzip",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T05:48:24.153680Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "6.0",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/n937zrwc38azxwd2i74qk7csv0jk3jv2-unzip-6.0"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "unzip",
+      "broken": false,
+      "derivation": "/nix/store/j2i0rhj6yf942qbpp6zla1ciyql94pai-unzip-6.0.drv",
+      "description": "Extraction utility for archives compressed in .zip format",
+      "install_id": "unzip",
+      "license": "Info-ZIP",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "unzip-6.0",
+      "pname": "unzip",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:55.358119Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "6.0",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/7spg413l99yvpnjflg6zgn6wcjcn08h8-unzip-6.0"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "unzip",
+      "broken": false,
+      "derivation": "/nix/store/lyg2k3mam15b034iirp3sg06i3zfqqac-unzip-6.0.drv",
+      "description": "Extraction utility for archives compressed in .zip format",
+      "install_id": "unzip",
+      "license": "Info-ZIP",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "unzip-6.0",
+      "pname": "unzip",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:11.027118Z",
+      "stabilities": [
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "6.0",
+      "outputs_to_install": [
+        "out",
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/i7hk9cvz677an62l0qf0gk0cpcg7p80j-unzip-6.0"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    }
+  ]
+}

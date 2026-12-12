@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jono Finger — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1f2328;
+    --muted: #5a6270;
+    --accent: #1f6f5c;
+    --rule: #d6dbe0;
+    --side-bg: #f3f6f5;
+  }
+  @page { size: Letter; margin: 0.45in 0.5in; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0;
+    font-family: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.32;
+    color: var(--ink);
+  }
+  .page { max-width: 8.5in; margin: 0 auto; }
+  @media screen { .page { padding: 0.5in; } }
+  a { color: inherit; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header { border-bottom: 2px solid var(--accent); padding-bottom: 6pt; margin-bottom: 10pt;
+           display: flex; justify-content: space-between; align-items: flex-end; gap: 12pt; }
+  h1 { font-size: 23pt; line-height: 1; margin: 0; letter-spacing: -0.3pt; }
+  .tagline { color: var(--accent); font-weight: 600; font-size: 11pt; margin-top: 3pt; }
+  .contact { text-align: right; color: var(--muted); font-size: 9pt; line-height: 1.4; }
+
+  .cols { display: grid; grid-template-columns: 2.05in 1fr; gap: 0 18pt; }
+  aside { border-right: 1px solid var(--rule); padding-right: 14pt; }
+
+  h2 { font-size: 9pt; text-transform: uppercase; letter-spacing: 1.2pt; color: var(--accent);
+       margin: 12pt 0 5pt; padding-bottom: 2pt; border-bottom: 1px solid var(--rule); }
+  section:first-child > h2 { margin-top: 0; }
+
+  aside p, aside li { font-size: 9pt; }
+  aside section { break-inside: avoid; }
+  aside ul { list-style: none; padding: 0; margin: 0; }
+  aside li { margin-bottom: 5pt; break-inside: avoid; }
+  .label { font-weight: 600; display: block; }
+  .sub { color: var(--muted); }
+
+  .job { margin-bottom: 8pt; break-inside: avoid; }
+  .job-head { display: flex; justify-content: space-between; gap: 8pt; }
+  .org { font-weight: 700; font-size: 10.5pt; }
+  .role { font-weight: 600; }
+  .dates { color: var(--muted); white-space: nowrap; font-size: 9pt; }
+  .summary { font-style: italic; color: var(--muted); margin: 1pt 0 2pt; }
+  ul.bul { margin: 2pt 0 0; padding-left: 12pt; }
+  ul.bul li { margin-bottom: 1.5pt; }
+  .tech { color: var(--muted); }
+
+  .item { margin-bottom: 4pt; break-inside: avoid; }
+  .item b { font-weight: 700; }
+  .url { color: var(--accent); font-size: 8.8pt; }
+  .stats { margin: 0 0 5pt; }
+  /* private fields are filled from env vars by render.py; unfilled ones stay hidden */
+  .private:has([data-env]:empty) { display: none; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <div>
+    <h1>Jono Finger</h1>
+    <div class="tagline">Mission-driven, open source, full stack developer</div>
+  </div>
+  <div class="contact">
+    Berkeley, California<span class="private"> · <span data-env="RESUME_PHONE"></span></span><br>
+    <span class="private"><a data-env="RESUME_EMAIL" data-href-prefix="mailto:"></a> · </span><a href="https://www.dgt.is">www.dgt.is</a><br>
+    <a href="https://www.linkedin.com/in/jfinger/">linkedin.com/in/jfinger</a> · <a href="https://github.com/jonocodes">github.com/jonocodes</a>
+  </div>
+</header>
+
+<div class="cols">
+<aside>
+
+  <section>
+    <h2>Recommendations</h2>
+    <p style="margin:0">Reviews from previous managers: <a class="url" href="https://www.linkedin.com/in/jfinger/details/recommendations/">see them on LinkedIn</a></p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li><span class="label">Languages</span>Python, TypeScript, JavaScript, SQL, Java, C#, PHP</li>
+      <li><span class="label">Backend</span>FastAPI, Django, SQLAlchemy, Alembic, GraphQL, gRPC, Celery</li>
+      <li><span class="label">Frontend &amp; mobile</span>React, React Native, Next.js, PWAs, Streamlit</li>
+      <li><span class="label">Data</span>PostgreSQL, dbt, Airflow, Pandas, MySQL, Solr</li>
+      <li><span class="label">Infrastructure</span>GCP, AWS, Docker, Kubernetes, Helm, GitHub Actions, Nix</li>
+      <li><span class="label">Practices</span>Testing (pytest), CI/CD, security (OWASP), developer experience</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Talks</h2>
+    <ul>
+      <li><span class="label">Do You Even Need a Backend? Persistent Storage for Offline-First Web Apps</span><span class="sub">SCaLE 24x · 2027</span></li>
+      <li><span class="label">Penetration Testing the OWASP Top 10</span><span class="sub">Hands-on Juice Shop workshop · 2023–24; talk at SCaLE · 2026</span></li>
+      <li><span class="label">Computer Keyboards</span><span class="sub">Recurring talk, given many times over the years</span></li>
+      <li><span class="label">Designing APIs to Address the GraphQL n+1 Problem</span><span class="sub">Udemy tech talk · 2021</span></li>
+      <li><span class="label">The Secret Language of Juggling</span><span class="sub">Recurring talk, given many times over the years</span></li>
+      <li><a class="url" href="https://www.dgt.is">More at dgt.is</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <ul>
+      <li><span class="label">M.S. Computer Science</span>UC Santa Cruz · 2008<br><span class="sub">Thesis: Assessment of Rank Joins with Optimal Cost (C, C++, PostgreSQL)</span></li>
+      <li><span class="label">B.S. Computer Science</span>UC Santa Cruz · 2005<br><span class="sub">Minor in Electronic Music</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Interests</h2>
+    <p style="margin:0 0 4pt">Biking, playing dobro, self-hosting, pattern-based club juggling</p>
+    <p style="margin:0"><span class="label">Podcasts</span>Linux Unplugged, 2.5 Admins, Self-Hosted, 80,000 Hours</p>
+  </section>
+
+</aside>
+
+<main>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-head"><div><span class="org">Terradot</span> · <span class="role">Software Engineer</span></div><span class="dates">May 2025 – Present</span></div>
+      <div class="summary">Backend, data platform and infrastructure engineering for a carbon removal company, plus web and mobile app features</div>
+      <ul class="bul">
+        <li>Led the build of a separate analytics warehouse, with scheduled syncs from production and partner databases, and moved BI, finance and carbon-accounting reporting onto it <span class="tech">(PostgreSQL, dbt, GCP)</span></li>
+        <li>Geospatial library and self-serve planner so scientists could design farm soil-sampling plans themselves, shown as maps on the web and offline in the field app <span class="tech">(Python, Streamlit, React Native)</span></li>
+        <li>Led the move of soil-sample lab requests from scripts and spreadsheets into the platform, including sample-to-lab assignment and chain-of-custody exports <span class="tech">(Python, FastAPI, Next.js)</span></li>
+        <li>Created a shared Python domain library (models, migrations, services) used by the API and internal apps <span class="tech">(SQLAlchemy, Alembic, pytest)</span></li>
+        <li>Moved finance and carbon-accounting calculations from hand-run SQL into tested dbt models, with schema changes shipped only through CI <span class="tech">(dbt, GitHub Actions)</span></li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><div><span class="org">Populus</span> · <span class="role">Staff Engineer</span></div><span class="dates">Apr 2023 – May 2025</span></div>
+      <ul class="bul">
+        <li>Web app for cities to manage streets and curbs <span class="tech">(FastAPI, React)</span></li>
+        <li>Pipelines for scooter data processing <span class="tech">(Python, Pandas, Airflow, GCP)</span></li>
+        <li>Created a new test framework to increase security, reliability, and speed <span class="tech">(pytest)</span></li>
+        <li>Created an admin panel for internal users and developers <span class="tech">(Python, SQLAdmin, JavaScript)</span></li>
+        <li>Led a workshop on penetration testing the OWASP Top 10; gave tech talks on best practices and testing</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><div><span class="org">Udemy</span> · <span class="role">Senior Full Stack Software Engineer</span></div><span class="dates">Jan 2021 – Feb 2023</span></div>
+      <ul class="bul">
+        <li>Development on course and assessment taking <span class="tech">(Python, Django, React)</span></li>
+        <li>Team lead for GraphQL (Apollo), gRPC (Python, TypeScript), and infrastructure <span class="tech">(Kubernetes, Docker, Helm, AWS, monitoring, CI/CD)</span></li>
+        <li>Founded the Local Development Guild, improving developer experience through tooling, documentation and outreach</li>
+        <li>Hackathons: generated a dataset so developers can work offline; improved Django Admin for developers and administrators</li>
+        <li>Mentored junior developers, and with The Last Mile (technology training for incarcerated individuals preparing for reentry)</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><div><span class="org">PresenceLearning</span> · <span class="role">Senior Backend Engineer</span></div><span class="dates">Apr 2018 – Jan 2021</span></div>
+      <ul class="bul">
+        <li>Client scheduling, availability and statistics</li>
+        <li>Provider billing and notification systems</li>
+        <li>Streaming video sharing</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><div><span class="org">Public Library of Science</span> · <span class="role">Senior Software Engineer</span></div><span class="dates">Oct 2013 – Mar 2018</span></div>
+      <ul class="bul">
+        <li>Technical lead for the Platform team and cross-team point of contact; contributed to organizational standards and architecture, including high availability, CI and release planning</li>
+        <li>Created users database, API, registration system, and administration</li>
+        <li>Wrote a program to score and match articles with reviewers based on previous works and reviews</li>
+        <li>Built a versioned content repository for binary assets, and a public search indexer for external sites</li>
+        <li>Cross-team operational and testing work</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-head"><div><span class="org">HistoRx</span> · <span class="role">Bioinformatics Software Developer</span> · New Haven, CT</div><span class="dates">Feb 2009 – Jun 2013</span></div>
+      <ul class="bul">
+        <li>Desktop and web image analysis software for fluorescent microscopy, including deep-zoom area selection and custom image file types</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Open Source</h2>
+    <p class="stats">2,400+ commits and 540+ pull requests across 137 repositories over 17 years. Full activity: <a class="url" href="https://jonocodes.github.io/activity/">jonocodes.github.io/activity</a></p>
+    <div class="item"><b>remoteStorage ecosystem</b> — Concurrency and disconnect fixes in the armadietto server, token refresh in remotestorage.js, spec contributions</div>
+    <div class="item"><b>NixOS / nixpkgs</b> — Package maintainer</div>
+    <div class="item"><b>SQLAdmin</b> — Feature development, bug fixing and styling for the SQLAlchemy/FastAPI admin panel <span class="tech">(Python)</span></div>
+    <div class="item"><b>Cypht</b> — Packaging, configuration, testing and project management for the web email client <span class="tech">(Docker, PHP)</span></div>
+    <div class="item sub">Also: Gedit plugins, OpenFaaS</div>
+  </section>
+
+  <section>
+    <h2>Personal Projects</h2>
+    <div class="item"><b>Savr</b> — Local-first read-it-later PWA with remoteStorage sync, browser extension and summarization <span class="tech">(TypeScript, React, Dexie)</span> <a class="url" href="https://github.com/jonocodes/savr">github.com/jonocodes/savr</a></div>
+    <div class="item"><b>RSilo</b> — Single-user remoteStorage server on Cloudflare <span class="tech">(Bun, Cloudflare Workers)</span> <a class="url" href="https://github.com/jonocodes/RSilo">github.com/jonocodes/RSilo</a></div>
+    <div class="item"><b>StashCast</b> — Stash web audio and video into your own podcast feed to watch later <span class="tech">(Python)</span> <a class="url" href="https://stashcast.net/">stashcast.net</a></div>
+    <div class="item"><b>deckd</b> — Virtual touch control surface for your desktop; web client and daemon for Linux and macOS <span class="tech">(Python, React, TypeScript)</span> <a class="url" href="https://jonocodes.github.io/deckd/">jonocodes.github.io/deckd</a></div>
+    <div class="item"><b>SF Carpool</b> — Offline-first PWA for coordinating San Francisco casual carpool <span class="tech">(Triplit, PWA)</span> <a class="url" href="https://sfcarpool.app">sfcarpool.app</a></div>
+    <div class="item"><b>PWDer</b> — Turn your documentation into a live demo <span class="tech">(Ruby)</span> <a class="url" href="https://github.com/jonocodes/pwder">github.com/jonocodes/pwder</a></div>
+  </section>
+
+</main>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Full resume with phone/email, and the values themselves: never commit
+*Private*
+.env
+.direnv/
+__pycache__/
+.claude/settings.local.json
