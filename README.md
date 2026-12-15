@@ -25,6 +25,15 @@ Outputs, in the project root:
 
 * `JonoFinger_ResumePublic.pdf` / `.odt`: no phone or email
 * `JonoFinger_ResumePrivate.pdf` / `.odt`: with phone and email (gitignored)
+* `JonoFinger_PeerFeedback_Udemy2023.pdf`: PDF of `peer-feedback.html`
+
+## Peer feedback page
+
+`peer-feedback.html` is the Udemy 2023 Betterworks peer feedback, copied word for word
+(typos included) so it can be quoted exactly. It is a static page with no private fields.
+The resume's Recommendations section links to it at
+https://jonocodes.github.io/resume/peer-feedback.html, and `build_site.sh` publishes the page
+and its PDF next to the resume.
 
 ## Private values
 

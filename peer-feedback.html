@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jono Finger — Peer Feedback, Udemy 2023</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  /* Same look as index.html (the resume) */
+  :root { --ink: #1f2328; --muted: #5a6270; --accent: #1f6f5c; --rule: #d6dbe0; }
+  @page { size: Letter; margin: 0.6in 0.7in; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
+         font-size: 10.5pt; line-height: 1.45; color: var(--ink); }
+  .page { max-width: 7.2in; margin: 0 auto; }
+  @media screen { .page { padding: 0.6in 0.5in; } }
+  a { color: var(--accent); }
+
+  header { border-bottom: 2px solid var(--accent); padding-bottom: 6pt; margin-bottom: 14pt; }
+  h1 { font-size: 22pt; line-height: 1.1; margin: 0; letter-spacing: -0.3pt; }
+  .tagline { color: var(--accent); font-weight: 600; font-size: 11.5pt; margin-top: 3pt; }
+  .intro { color: var(--muted); font-size: 9.5pt; margin-top: 4pt; }
+
+  article { margin-bottom: 16pt; }
+  h2 { font-size: 13pt; margin: 0 0 6pt; padding-bottom: 2pt; border-bottom: 1px solid var(--rule); }
+  h2 .title { font-weight: 400; color: var(--muted); }
+  h3 { font-size: 10.5pt; color: var(--accent); margin: 9pt 0 3pt; }
+  h4 { font-size: 10.5pt; margin: 7pt 0 2pt; }
+  p { margin: 0 0 6pt; }
+  ul { margin: 0 0 6pt; padding-left: 16pt; }
+  li { margin-bottom: 3pt; }
+  h2, h3, h4 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+
+  @media print { .screen { display: none; } }
+
+  @media screen and (max-width: 700px) {
+    body { font-size: 16px; }
+    .page { padding: 20px 16px 32px; }
+    h1 { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <h1>Jono Finger</h1>
+  <div class="tagline">Peer Feedback · Udemy · 2023</div>
+  <div class="intro">Unedited peer feedback from Udemy's 2023 review cycle (Betterworks), copied word for word.
+    <a href="https://jonocodes.github.io/resume/">Resume</a><span class="screen"> · <a href="JonoFinger_PeerFeedback_Udemy2023.pdf">PDF</a></span></div>
+</header>
+
+<article>
+  <h2>John Fesenko<span class="title">, Senior Staff Software Engineer</span></h2>
+
+  <h3>1. Describe 2-3 strengths this employee has and how each impacts Udemy?</h3>
+  <p>I've worked with Jono even before we worked at Udemy, when we were engineers together at PLOS.org. Even back then, he was a detail-oriented and highly-knowledgeable coder who was respected by his peers, and was a passionate advocate for the use of technologies that made development easier for everyone.</p>
+  <p>He has brought those same qualities to Udemy where, in addition to his already substantial responsibilities, he spearheaded, organized, and serves as lead coder for the Local Dev Guild, which has already significantly increased the consistency and efficiency of local development practices.</p>
+  <p>He's also a great fit for our culture, and is an exemplar of Udemy's values: he is certainly results driven, learning and experimenting with newer technologies to serve the common good, and a pleasure to work with personally as well. Top notch!</p>
+
+  <h3>2. What could this employee change and how might that improve their impact at Udemy?</h3>
+  <p>I think the only thing that should change is that we need to give Jono rein over larger projects that he can sink his teeth into and a support structure to enable their success.</p>
+
+  <h3>3. Any other feedback for this employee?</h3>
+  <p>Jono is a huge asset to Udemy and I sincerely hope he remains with us for a long time. We would do nothing but benefit from his continued contributions.</p>
+</article>
+
+<article>
+  <h2>Christian Ambriz<span class="title">, Senior Staff Engineer</span></h2>
+
+  <h3>1. Describe 2-3 strengths this employee has and how each impacts Udemy?</h3>
+  <h4>Results:</h4>
+  <p>Jono is results oriented. He led the team's transition from graphql to grpc. Setting up the infrastructure for the measure-competence service and refactoring a large number of our end points to use the new infrastructure. Moving to grpc required Jono to talk to people across teams to make sure our team followed best practices set up by our architects. He was able to set goals for the transition by creating incremental tickets to consistently move the project forward.</p>
+  <p>As our team increased and the company updated different parts of the infrastructure across our Udemy tech-stack our team's onboarding process became stale and our measure-competence service local development would break. Jono updated documentation and made updates to local environment development to keep the team productive. Whenever something breaks he is the point of contact to debug and fix the issue.</p>
+  <p>Another project Jono delivered results was transitioning from using collections created in our measure-competence service to using the collections service. In the transition Jono first supported both collections and then removed dependencies on measure-competence service collections. This made sure there was no downtime and issues.</p>
+
+  <h4>Autonomy:</h4>
+  <p>Jono delivers projects with minimal to no oversight. He is able to take on big projects like transitioning our measure-competence service to using protos/grpc from start to finish. He first gathers information and speaks with stakeholders across teams to learn the best practices our team should follow. He then creates incremental tickets to keep our team moving to our full transition. Whenever there is no exact company best practice Jono discusses possible solutions and researches other practices to make sure our process is scalable and easy to understand.</p>
+  <p>Jono is not only able to work on his project with little oversight but he also has become someone other teams can talk to when they have questions. He was the person in contact for the personal plan team when they had implementation tickets and questions about our service. He is also helping Nati with new service best practices, reviewing his PRs and making sure all the infrastructure is set up correctly.</p>
+  <p>A major issue Jono worked on was a graphql issue where users in organizations were being denied access to graphql APIs. He researched the issue proactively looking at logs, sentry, servers and setting up meetings with architects and graphql experts. Our team was told that it must be an issue without service but Jono's research led us to believe it could be an issue with graphql auth. Because of Jono's proactive work we were able to find an issue in graphql auth that could have affected a large number of our Udemy Business consumers. This was a great effort where Jono with no oversight and sometimes being led the wrong way found the issue with his experience as an engineer. Great job!</p>
+
+  <h4>Scope:</h4>
+  <p>Jono has worked on many projects that affected our whole team and required constant communication with other teams. Adding protos/grpc required him to constantly talk to our architects and service experts to make sure he implemented company best practices. He then hosted meetings to update the team on how to create new grpc APIs and work with protos. He supported the personal plan team implementing assessments in personal plan products.</p>
+  <p>He also has been integral in creating a smooth onboarding process for our team. He updates documentation and is the point of contact for any issues we have with our development environment. Whenever something is out of date he is always there to fix the issue and help unblock people. This is crucial to make sure everyone on the team stays as productive as possible.</p>
+  <p>Jono delivers projects that have a positive impact on the whole team as well as making sure team members are up to date with best practices we should follow while developing features.</p>
+
+  <h4>Knowledge:</h4>
+  <p>Jono is a seasoned engineer. I trust that Jono will find the right stakeholders to talk to, use the proper technology and deliver scalable quick solutions. Jono has led and updated our onboarding documentation guiding old and new team members on best ways to set up development environments as well as debugging. He has held engineering meetings with the team to talk about using protos/grpc and new graphql practices. He is the point of contact for questions on setting up assessment management services. He was the contact point for the personal plan team on integrating assessments in personal plans.</p>
+
+  <h4>Leadership:</h4>
+  <p>Jono is a point of contact for different technologies on our team. He is the most knowledgeable about our development environment, how protos/grpc works and how our graphql apis work. This really helps the team quickly debug issues while developing as well as in production. Jono always spreads his knowledge with other engineers by writing and keeps documentation up to date as well as being available for meetings to answer any questions team members have. He is also very knowledgeable in our assessment service which makes him a great point contact for other teams that want to access our assessment information.</p>
+
+  <h3>2. What could this employee change and how might that improve their impact at Udemy?</h3>
+  <p>Jono should continue to work on features that impact the whole team, continue being a point of contact for other teams to implement assessments within their products and continue to support the team's productivity.</p>
+
+  <h3>3. Any other feedback for this employee?</h3>
+  <p>Great job.</p>
+</article>
+
+<article>
+  <h2>Hamza Erbay<span class="title">, Senior Staff Software Engineer</span></h2>
+
+  <h3>1. Describe 2-3 strengths this employee has and how each impacts Udemy?</h3>
+  <ul>
+    <li>I worked with Jono on Assessments in the Personal Plan project. Thanks to Jono for unblocking us, updating the endpoints, and resolving our request very quickly.</li>
+    <li>Jono is a great asset to Udemy. He has excellent knowledge of GraphQL. I'm glad that he took the brown bag session about GraphQL. That enlightens the engineers who are not familiar with GraphQL. Also, he made excellent wiki docs about the GraphQL topic.</li>
+    <li>Jono is passionate about improving the dev experience work. He is contributing to the udenv repo to enhance the local dev experience.</li>
+    <li>Besides of technical side, Jono is building leadership skills by volunteering in the mentorship program (Last Mile and Mentor U).</li>
+  </ul>
+
+  <h3>2. What could this employee change and how might that improve their impact at Udemy?</h3>
+  <ul>
+    <li>Keep continuing to GraphQL contribution. Which is a new thing for us.</li>
+    <li>Local dev is painful for frontend teams. I would like to see/collaborate with him on speeding up the local development if it's possible.</li>
+  </ul>
+
+  <h3>3. Any other feedback for this employee?</h3>
+  <ul>
+    <li>Nothing comes to my mind</li>
+  </ul>
+</article>
+
+<article>
+  <h2>Wynne Tran<span class="title">, Senior Software Engineer</span></h2>
+
+  <h3>1. Describe 2-3 strengths this employee has and how each impacts Udemy?</h3>
+  <p>Jono is a key member of the measure competence team and has made significant contributions to adaptive assessments and the engineering team as a whole.</p>
+  <p>He has taken the lead on graphQL and came up with a good solution for authorization for our assessments service using best practices, and he always has good inputs in team discussions. There was a time where I needed to figure out how to add assessment assigned data (which is in the monolith DB) to our assessments (which are in a separate DB). I asked for help from the graphQL team on the best way to approach the authentication and wasn’t getting straight answers, but he backed me up in my conversation with the architects to come up with a solution that worked, while also getting them to help our team with the implementation involving a new service for the solution. This showed that he cares about moving our team forward and will proactively communicate with whoever and do whatever it takes to come to agreed solutions quickly.</p>
+  <p>Not only does he take the lead on work within our team, but he also takes initiative on dev environment problems by starting the local dev guild to improve engineers’ everyday work environments. The local dev environment can be finicky and we always bump into issues with it, but Jono organized a guild where we meet every few weeks and work on ways to make local development smooth to increase engineers’ productivity.</p>
+
+  <h3>2. What could this employee change and how might that improve their impact at Udemy?</h3>
+  <p>I don't see anything he can improve on, I think he's doing great and already has a positive impact on Udemy :)</p>
+
+  <h3>3. Any other feedback for this employee?</h3>
+  <p>Overall I’ve really enjoyed working with Jono and think that he is an extremely valuable member of the engineering team here at Udemy.</p>
+</article>
+
+<article>
+  <h2>Filipe Felisbino<span class="title">, Architect</span></h2>
+
+  <h3>1. Describe 2-3 strengths this employee has and how each impacts Udemy?</h3>
+  <ul>
+    <li>Jono demonstrated leadership and autonomy driving the Local Dev Guild. He's been organizing meetings, running an Asana project, talking to SMEs for different areas and finding volunteers to help with the work, etc.</li>
+    <li>I've noticed he often helps other engineers on a variety of issues, from code to dev environment setup showing he's knowledgeable and can be a multiplying force, helping coworkers to move faster.</li>
+  </ul>
+
+  <h3>2. What could this employee change and how might that improve their impact at Udemy?</h3>
+  <p>I haven't worked directly with Jono recently so I wouldn't be able to make a fair judgment here.</p>
+
+  <h3>3. Any other feedback for this employee?</h3>
+  <p>Just keep being great :-)</p>
+</article>
+
+<article>
+  <h2>Carly McJunkin<span class="title">, Senior Product Manager</span></h2>
+
+  <h3>1. Describe 2-3 strengths this employee has and how each impacts Udemy?</h3>
+  <p>Jono has many strengths that benefit Udemy, but I will focus on his strengths within the categories of Autonomy, Knowledge, and Leadership.</p>
+  <p>For Autonomy...Jono is an effective collaborator and proactively works with others to solve complex problems and/or bring them to the attention of the appropriate people. He has reached out to me on more than one occasion to provide me with details on where we can improve on our product experience, while working through the complex task at-hand. He was integral to the release of assessments within the new Personal Plan market segment and advocated for product and process improvements throughout the project. I appreciate his level of dedication for both delivering a product and doing so in a way that benefits the work load for all collaborators.</p>
+  <p>For Knowledge...Jono is a seasoned, experienced professional for all things within service maintenance. He has a wealth of knowledge on gRPC and GraphQL, among others, which he shares across peer groups at Udemy. He has presented at brown bags and volunteered to serve as a mentor within the Last Mile program. The latter effort shows a level of compassion and humanity beyond just being an expert in his field. I greatly appreciate his contributions to the knowledge of our team and others.</p>
+  <p>For Leadership....Jono is a true leader for our team, and others as well. Jono runs our bi-weekly sprint retrospectives and is constantly striving for the betterment and efficiency of his peers. As a result of his leadership and other qualities mentioned above, others look to him for guidance and support, which he happily provides. I appreciate that he is a positive contributor to our team.</p>
+
+  <h3>2. What could this employee change and how might that improve their impact at Udemy?</h3>
+  <p>I do not have advice for improvements for Jono, but I want him to continue to be an advocate for the appropriate processes and product goals within Udemy. We recently completed the project to provide assessments to personal plan subscribers and Jono consistently questioned the goals of certain suggested product improvements, as well as which market segments should experience each. I appreciated his input and questions throughout the process.</p>
+
+  <h3>3. Any other feedback for this employee?</h3>
+  <p>Jono - thank you for always being a positive member of the team. You contribute greatly to our team dynamic and I know others appreciate your input and contributions.</p>
+</article>
+
+<article>
+  <h2>Nati Tessema<span class="title">, Senior Engineer - Full Stack</span></h2>
+
+  <h3>1. Describe 2-3 strengths this employee has and how each impacts Udemy?</h3>
+  <h4>Taking initiative:</h4>
+  <ul>
+    <li>Jono consistently goes beyond what is expected of him in his role. He takes on broad projects with scope beyond our immediate team and maneuvers his way through them skillfully. In addition to sharing his knowledge by giving Brown Bag Talks, Jono spearheaded the Local Dev Guild which aims to improve the working environment of every developer in Udemy. Jono is taking on a lot of the work that the Guild is doing and is collaborating with senior engineers across the company to improve our engineering processes. One of the cool projects I’ve seen Jono work on is removing our dependency on legacy-dev databases. Jono started this during the Hackathon and has succeeded in removing the dependency on some tables so we can work more efficiently. When there’s an opportunity to tackle a new problem, Jono is someone who fearlessly tackles it without hesitation and I appreciate that.</li>
+  </ul>
+  <h4>Gets things done:</h4>
+  <ul>
+    <li>No matter the size of the task, Jono delivers results. He doesn’t need much guidance or supervision with his work but also knows when to ask for input when he needs it or is blocked by something. The scope of the projects he works on is broad and often involves working with different teams and engineering leaders in Udemy. The knowledge that he has from working with many different teams allows him to see solutions to problems that only present themselves by having a bigger picture understanding of how our processes work and this helps other engineers around Jono get things done more effectively as well. Jono leads by example in getting things done and getting them done in the right way and this is a huge asset to our entire engineering org. Jono is also the point person for technologies like GraphQL and gRPC because he has led on multiple projects in these areas. He's been a big help to me when thinking through the schema and APIs for the Assessment Maintenance service and I know he helps others with their projects too. His impact is truly immense!</li>
+  </ul>
+
+  <h3>2. What could this employee change and how might that improve their impact at Udemy?</h3>
+  <p>Jono’s doing great. I can’t think of anything that might improve his impact aside from doing what he’s already doing.</p>
+
+  <h3>3. Any other feedback for this employee?</h3>
+  <p>Jono is a fantastic member of our team. I feel fortunate to be able to work with him.</p>
+</article>
+
+<article>
+  <h2>Lexi Lay<span class="title">, Senior Data Scientist</span></h2>
+
+  <h3>1. Describe 2-3 strengths this employee has and how each impacts Udemy?</h3>
+  <ul>
+    <li>Jono is a great collaborative partner, taking his time to understand the potential impacts of his work and communicating with relevant stakeholders as projects progress.</li>
+    <li>Jono consistently demonstrates that he is a thoughtful, reliable resource for the entire portfolio by focusing on process improvement and emphasizing attention to detail in his work.</li>
+  </ul>
+
+  <h3>2. What could this employee change and how might that improve their impact at Udemy?</h3>
+  <ul>
+    <li>It is my opinion that Jono is an extremely knowledgeable engineer and I value his input very much. I would love to hear Jono's input more often, as I think most of us could learn a lot from his insight.</li>
+  </ul>
+
+  <h3>3. Any other feedback for this employee?</h3>
+  <p>It has been a pleasure getting to know Jono better over the past couple of months working together. He has become a strategic partner and resource for me in my own work. I know I can count on Jono to help answer any clarifying questions I throw at him, and always produce high quality work.</p>
+</article>
+
+<article>
+  <h2>Abbas Hachem<span class="title">, Software Architect</span></h2>
+
+  <h3>1. Describe 2-3 strengths this employee has and how each impacts Udemy?</h3>
+  <ul>
+    <li>From my work with Jono so far, he seems to ask the right questions and iterate until every part is covered and well-understood. He is knowledgeable in the areas he's working on and eager to make sure it is in line with the greater picture.</li>
+    <li>It was easy to collaborate with Jono on the Assignable service / Assessments integration. He reliably tested the integration and could tell that it will work in production.</li>
+    <li>He wasn't satisfied with a half-working solution where reflection was exported but not working and kept at it until we had it fully working. He seems to make the ones working with him go the extra mile to do their best.</li>
+  </ul>
+
+  <h3>2. What could this employee change and how might that improve their impact at Udemy?</h3>
+  <p>Perhaps one suggestion for Jono would be to increase his involvement and develop expertise in Kotlin by migrating a service to Kotlin or creating a new one.</p>
+
+  <h3>3. Any other feedback for this employee?</h3>
+  <p>Not really. Keep on the great investigative approach!</p>
+</article>
+
+</div>
+</body>
+</html>

@@ -15,6 +15,8 @@ pdf() { # pdf <render flags...> <out.pdf>
 }
 
 pdf --public JonoFinger_ResumePublic.pdf
+# Udemy 2023 peer feedback: a static page, no private fields
+"$CHROME" "${FLAGS[@]}" --print-to-pdf=JonoFinger_PeerFeedback_Udemy2023.pdf "file://$PWD/peer-feedback.html"
 python3 build_odt.py --public
 
 if [[ -n "${RESUME_PHONE:-}" && -n "${RESUME_EMAIL:-}" ]]; then
