@@ -32,6 +32,14 @@ check:
     [ $fail = 0 ] && echo "OK"
     exit $fail
 
+# Fail if a committed PDF wasn't built from the current HTML (CI runs this too)
+fresh:
+    python3 pdfs.py check
+
+# Run the tests
+test:
+    python3 -m unittest -v
+
 # Build the public web version into _site/ (what CI deploys to Pages)
 site:
     ./build_site.sh

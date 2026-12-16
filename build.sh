@@ -18,6 +18,8 @@ pdf --public JonoFinger_ResumePublic.pdf
 # Udemy 2023 peer feedback: a static page, no private fields
 "$CHROME" "${FLAGS[@]}" --print-to-pdf=JonoFinger_PeerFeedback_Udemy2023.pdf "file://$PWD/peer-feedback.html"
 python3 build_odt.py --public
+# record the sources and month these PDFs were built from (checked by CI, see pdfs.py)
+python3 pdfs.py stamp
 
 if [[ -n "${RESUME_PHONE:-}" && -n "${RESUME_EMAIL:-}" ]]; then
   pdf JonoFinger_ResumePrivate.pdf
