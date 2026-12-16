@@ -18,6 +18,8 @@ just build   # PDFs (via headless chromium) + editable ODTs
 just check   # private values are absent from the repo and public builds, present in private ones
 just all     # clean + build + check
 just clean   # remove generated files
+just fresh   # fail if a committed PDF wasn't built from the current HTML
+just test    # unit tests (stdlib unittest)
 just site    # public web version into _site/ (what Pages serves)
 ```
 
@@ -56,11 +58,35 @@ field is empty.
 
 ## Web version (GitHub Pages)
 
-The repo is private; only the public render is published. On every push to `main`,
-`.github/workflows/pages.yml` runs `build_site.sh`, which writes `render.py --public` to
-`_site/index.html`, copies in the committed public PDF/ODT, and fails if any private field
-survived. On screens under 700px wide, a script at the end of `index.html` turns the two
+The repo is public; private values never enter it, and only the public render is published.
+`.github/workflows/pages.yml` runs `build_site.sh` on every push to `main` (then deploys) and
+on pull requests (build only). `build_site.sh` writes `render.py --public` to
+`_site/index.html` and copies in the committed public PDF/ODT. It fails if:
+
+* a committed PDF wasn't built from the current sources (`python3 pdfs.py check`, also
+  `just fresh`). `just build` writes `pdfs.lock`, which records a sha256 of each public PDF and
+  of the files it is built from (`index.html`, `render.py`, `build.sh`; `peer-feedback.html`
+  for the peer feedback PDF). If any of them changes without a rebuild, the check fails. That
+  includes a PDF swapped by picking one side of a merge conflict.
+* any private field survived the public render
+* the footer has no last-updated date
+* any relative link in the published pages points at a file that isn't in `_site/`
+
+CI also runs `just test`'s unit tests. It does not build PDFs itself, so the published PDF is
+always the one you built and looked at. After editing the HTML, run `just build` and commit
+the PDFs and `pdfs.lock` with it.
+
+The page ends with a footer: "Updated December 2026" (month and year), then on screen a PDF
+download link and a link to this repo, and in print (so in the PDF) a link to the live page, so
+an old copy points at the latest one. The ODT doesn't include the footer. The month is stored
+in `pdfs.lock`: `just build` sets it to the current month when `index.html` changed since the
+last build, and keeps it otherwise. The page and the PDF both read it from there, so they
+always show the same date. Opening `index.html` directly shows no date.
+
+The `<head>` has a description, a canonical URL, Open Graph tags (for link previews on LinkedIn,
+Slack, etc.; there is no preview image yet) and an inline SVG "JF" favicon.
+
+On screens under 700px wide, a script at the end of `index.html` turns the two
 columns into side-by-side panes you swipe between (Experience first, with a sticky
 "Experience | Skills & more" switch and skills as chips); without JS it falls back to one
 column, Experience first. Print and PDF are unaffected. That folder is deployed to Pages at https://jonocodes.github.io/resume/.
-The workflow does not rebuild the PDF, so run `just build` and commit before pushing.

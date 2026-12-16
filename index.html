@@ -4,6 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jono Finger — Resume</title>
+<meta name="description" content="Mission-driven, open source, full stack developer: backend, data platform and infrastructure engineering in Python and TypeScript.">
+<link rel="canonical" href="https://jonocodes.github.io/resume/">
+<!-- link previews (LinkedIn, Slack, etc.) -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Jono Finger — Resume">
+<meta property="og:description" content="Mission-driven, open source, full stack developer: backend, data platform and infrastructure engineering in Python and TypeScript.">
+<meta property="og:url" content="https://jonocodes.github.io/resume/">
+<meta property="profile:first_name" content="Jono">
+<meta property="profile:last_name" content="Finger">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f6f5c'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%23fff' text-anchor='middle'%3EJF%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -109,6 +120,21 @@
     html.swipe .skills .label { font-size: 12px; color: var(--muted); margin-bottom: 3px; }
     html.swipe .chip { display: inline-block; font-size: 13px; line-height: 1.2; padding: 3px 8px;
       margin: 0 4px 4px 0; border-radius: 999px; background: var(--side-bg); border: 1px solid var(--rule); }
+  }
+  /* footer: last-updated date (stamped by render.py from git), then the PDF download and source
+     link on screen, or a link to the live page in print so an old PDF points at the latest one */
+  .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4pt 14pt;
+    margin-top: 14pt; padding-top: 6pt; border-top: 1px solid var(--rule); color: var(--muted); font-size: 8.8pt; }
+  .site-footer a { color: var(--accent); }
+  .site-footer .updated:has(time:empty) { display: none; }
+  .site-footer .print { display: none; }
+  @media print {
+    .site-footer { margin-top: 10pt; padding-top: 4pt; font-size: 8pt; break-inside: avoid; }
+    .site-footer .web { display: none; }
+    .site-footer .print { display: inline; }
+  }
+  @media screen and (max-width: 700px) {
+    .site-footer { font-size: 14px; margin-top: 22px; padding-top: 10px; }
   }
   /* skill chips read as the original comma list anywhere the swipe layout is off */
   html:not(.swipe) .chip:not(:last-child)::after { content: ", "; }
@@ -280,6 +306,12 @@
 
 </main>
 </div>
+
+<footer class="site-footer">
+  <span class="updated">Updated <time data-updated></time></span>
+  <span class="web"><a href="JonoFinger_ResumePublic.pdf" download>Download PDF</a> · <a href="https://github.com/jonocodes/resume">Source on GitHub</a></span>
+  <span class="print">Latest version: <a href="https://jonocodes.github.io/resume/">jonocodes.github.io/resume</a></span>
+</footer>
 </div>
 <script>
 // Phones: show Experience and the sidebar as two side-by-side columns you swipe between,
